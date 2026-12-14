@@ -1,0 +1,67 @@
+
+.tarjeta {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  border: 1px solid #888;
+  background-color: #fff;
+  box-sizing: border-box;
+}
+
+
+.tarjeta-banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 66px;
+  padding: 12px;
+  box-sizing: border-box;
+  text-align: center;
+  background-color: #e6e6e6;
+  border-bottom: 1px solid #888;
+  font-weight: bold;
+}
+
+.tarjeta-cuerpo {
+  padding: 14px;
+  flex: 1;
+}
+
+.tarjeta-cuerpo h3 {
+  margin: 0 0 10px;
+  font-size: 1.05rem;
+}
+
+.tarjeta-cuerpo p {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.4;
+  color: #333;
+}
+
+.tarjeta-cuerpo p + p {
+  margin-top: 4px;
+}
+
+.tarjeta-pie {
+  margin-top: auto;
+  padding: 10px 14px;
+  border-top: 1px solid #ccc;
+  background-color: #f5f5f5;
+}
+
+.tarjeta-pie button {
+  padding: 7px 14px;
+  border: 1px solid #666;
+  background-color: #fff;
+  cursor: pointer;
+}
+
+.tarjeta-pie button:hover {
+  background-color: #e6e6e6;
+}
+
+.tarjeta-pie button:focus-visible {
+  outline: 2px solid #333;
+  outline-offset: 2px;
+}

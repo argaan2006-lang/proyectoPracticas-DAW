@@ -1,0 +1,18 @@
+.pagina-principal {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.zona-central {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 16px;
+  align-items: start;
+}
+
+@media (max-width: 800px) {
+  .zona-central {
+    grid-template-columns: 1fr;
+  }
+}

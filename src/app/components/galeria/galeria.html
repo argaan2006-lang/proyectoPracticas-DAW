@@ -1,0 +1,12 @@
+<section class="galeria">
+  <h2>Galería</h2>
+
+  <div class="galeria-grid">
+    @for (item of elementos; track item.titulo) {
+      <article class="galeria-item">
+        <h3>{{ item.titulo }}</h3>
+        <p>{{ item.subtitulo }}</p>
+      </article>
+    }
+  </div>
+</section>

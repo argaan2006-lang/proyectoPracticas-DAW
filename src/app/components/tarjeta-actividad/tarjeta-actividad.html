@@ -1,0 +1,15 @@
+<article class="tarjeta">
+  <div class="tarjeta-banner">
+    <span>{{ titulo() }}</span>
+  </div>
+
+  <div class="tarjeta-cuerpo">
+    <h3>{{ titulo() }}</h3>
+    <p>{{ descripcion() }}</p>
+    <p><strong>Horario:</strong> {{ horario() }}</p>
+  </div>
+
+  <div class="tarjeta-pie">
+    <button type="button" (click)="verComentarios.emit(titulo())">Comentarios</button>
+  </div>
+</article>

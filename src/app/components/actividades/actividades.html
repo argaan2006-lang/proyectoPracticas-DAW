@@ -1,0 +1,20 @@
+<section class="actividades">
+  <h2>Actividades</h2>
+
+  <div class="actividades-grid">
+    @for (act of listaActividades; track act.titulo) {
+      <app-tarjeta-actividad
+        [titulo]="act.titulo"
+        [horario]="act.horario"
+        [descripcion]="act.descripcion"
+        (verComentarios)="toggleComentarios($event)"
+      />
+    }
+  </div>
+
+  @if (actividadSeleccionada) {
+    <div class="comentarios-wrapper">
+      <app-comentarios />
+    </div>
+  }
+</section>

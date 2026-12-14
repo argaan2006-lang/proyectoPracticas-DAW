@@ -1,0 +1,37 @@
+
+.actividades {
+  border: 1px solid #999;
+  background-color: #fafafa;
+  padding: 20px;
+  margin-top: 16px;
+}
+
+.actividades h2 {
+  margin: 0 0 14px;
+  font-size: 1.2rem;
+}
+
+.actividades-intro {
+  margin: 0 0 16px;
+  color: #333;
+}
+
+.actividades-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  align-items: stretch;
+}
+
+/* Adaptación a pantallas pequeñas */
+@media (max-width: 800px) {
+  .actividades-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 550px) {
+  .actividades-grid {
+    grid-template-columns: 1fr;
+  }
+}

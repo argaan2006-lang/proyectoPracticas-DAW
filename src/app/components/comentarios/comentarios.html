@@ -1,0 +1,40 @@
+<div class="comentarios-columna-izq">
+    <h3>Alimentación no Nautilus</h3>
+
+    @for (c of comentarios; track c.titulo + c.usuario + $index; let i = $index) {
+      <article class="comentario-item">
+        <div class="comentario-cabecera">
+          <strong>{{ c.titulo }}</strong>
+          <span class="comentario-usuario">Usuario: {{ c.usuario }}</span>
+        </div>
+        <p class="comentario-texto">
+          {{ c.texto }}
+        </p>
+        <div class="comentario-acciones">
+          <button type="button" (click)="toggleRespuesta(i)">Responder</button>
+          <button type="button" (click)="sumarUtil(c)">Útil ({{ c.utiles }})</button>
+        </div>
+
+        @if (c.respuestas && c.respuestas.length > 0) {
+          <ul class="comentario-respuestas">
+            @for (r of c.respuestas; track $index) {
+              <li>{{ r }}</li>
+            }
+          </ul>
+        }
+
+        @if (respondiendoA === i) {
+          <div class="respuesta-form">
+            <input
+              type="text"
+              [(ngModel)]="textoRespuesta"
+              placeholder="Escribe una respuesta..."
+            />
+            <button type="button" (click)="enviarRespuesta(c)" [disabled]="!textoRespuesta.trim()">
+              Enviar
+            </button>
+          </div>
+        }
+      </article>
+    }
+  </div>

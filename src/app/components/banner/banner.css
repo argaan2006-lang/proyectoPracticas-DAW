@@ -1,0 +1,23 @@
+.banner {
+  border: 1px solid #999;
+  background-color: #efefef;
+  padding: 32px 20px;
+  margin-top: 16px;
+}
+
+.banner-contenido h1 {
+  margin: 0 0 8px;
+  font-size: 1.6rem;
+}
+
+.banner-contenido p {
+  margin: 0 0 16px;
+  color: #333;
+}
+
+.banner-contenido button {
+  padding: 8px 14px;
+  border: 1px solid #666;
+  background-color: #fff;
+  cursor: pointer;
+}

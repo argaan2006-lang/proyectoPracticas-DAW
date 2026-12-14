@@ -1,0 +1,49 @@
+.pie {
+  border: 1px solid #999;
+  background-color: #f7f7f7;
+  padding: 20px;
+  margin-top: 24px;
+}
+
+.pie-fila {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.pie-fila-inferior {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid #ccc;
+}
+
+.pie-columna h3,
+.pie-columna h4 {
+  margin: 0 0 8px;
+  font-size: 1rem;
+}
+
+.pie-columna ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.pie-columna li {
+  margin-bottom: 4px;
+  font-size: 0.9rem;
+}
+
+.pie-columna a {
+  text-decoration: none;
+  color: #333;
+}
+
+.bloque-marca {
+  margin-bottom: 12px;
+}
+
+.bloque-marca p {
+  margin: 2px 0;
+  font-size: 0.9rem;
+}
